@@ -1,13 +1,13 @@
 # DesertIrrigationProblem
 AI-powered system for optimizing saline water irrigation using LSTM models for prediction and a Deep Q-Network (DQN) agent for real-time decision-making.
-# 🌱 Saline Irrigation Optimization
+#  Saline Irrigation Optimization
 
 This repository contains a project developed as part of the FASI practical work (Option SIT), focusing on **intelligent irrigation management in saline water contexts**.  
 The project combines **data preprocessing, time-series prediction with LSTM models, and reinforcement learning (DQN)** to optimize water usage and crop yield under salinity constraints.
 
 ---
 
-## 📖 Project Overview
+##  Project Overview
 
 Facing the scarcity of freshwater resources and the challenges of soil salinization, traditional irrigation methods are no longer sufficient.  
 This project proposes an **AI-based approach** to design a smart irrigation system that:
@@ -19,7 +19,7 @@ The final system aims to maximize agricultural productivity while minimizing the
 
 ---
 
-## ⚙️ Main Components
+##  Main Components
 
 ### 1. Data Preprocessing
 - Handling missing values (months, categorical/numerical features)  
